@@ -1,0 +1,106 @@
+{
+  "login": {
+    "title": "Xush kelibsiz",
+    "description": "Mehmonxonangizni boshqarish uchun tizimga kiring",
+    "emailLabel": "Elektron pochta",
+    "passwordLabel": "Parol",
+    "button": "Kirish"
+  },
+  "sidebar": {
+    "dashboard": "Boshqaruv paneli",
+    "rooms": "Xonalar",
+    "reservations": "Bronlar"
+  },
+  "dashboard": {
+    "title": "Boshqaruv paneli",
+    "description": "Mehmonxona holati haqida umumiy ma'lumot.",
+    "totalRooms": "Umumiy xonalar",
+    "availableRooms": "Bo'sh xonalar",
+    "activeReservations": "Faol bronlar",
+    "upcomingCheckins": "Yaqinlashayotgan kirishlar"
+  },
+  "rooms": {
+    "title": "Xonalarni boshqarish",
+    "description": "Mehmonxona xonalarini yaratish, yangilash va o'chirish.",
+    "addRoom": "Xona qo'shish",
+    "filterPlaceholder": "Xona raqami bo'yicha filtrlash...",
+    "table": {
+      "roomNumber": "Xona №",
+      "type": "Turi",
+      "price": "Narxi",
+      "status": "Holati",
+      "actions": "Harakatlar"
+    },
+    "form": {
+      "addTitle": "Yangi xona qo'shish",
+      "editTitle": "Xonani tahrirlash",
+      "roomNumber": "Xona raqami",
+      "type": "Xona turi",
+      "price": "Bir kecha uchun narx",
+      "status": "Holati",
+      "types": {
+        "single": "Bir kishilik",
+        "double": "Ikki kishilik",
+        "suite": "Lyuks"
+      },
+      "statuses": {
+        "available": "Bo'sh",
+        "occupied": "Band",
+        "maintenance": "Ta'mirda"
+      }
+    },
+    "actions": {
+      "edit": "Tahrirlash",
+      "delete": "O'chirish",
+      "confirmDeleteTitle": "Ishonchingiz komilmi?",
+      "confirmDeleteDescription": "Bu amalni bekor qilib bo'lmaydi. Bu xonani butunlay o'chirib yuboradi.",
+      "cancel": "Bekor qilish",
+      "continue": "Davom etish"
+    }
+  },
+  "reservations": {
+    "title": "Bronlarni boshqarish",
+    "description": "Mijozlarning bronlarini, kirish va chiqishlarini boshqarish.",
+    "addReservation": "Yangi bron",
+    "filterPlaceholder": "Mehmon ismi bo'yicha filtrlash...",
+    "table": {
+      "guestName": "Mehmon ismi",
+      "roomNumber": "Xona №",
+      "checkIn": "Kirish",
+      "checkOut": "Chiqish",
+      "status": "Holati",
+      "actions": "Harakatlar"
+    },
+    "form": {
+      "addTitle": "Yangi bron",
+      "editTitle": "Bronni tahrirlash",
+      "guestName": "Mehmon ismi",
+      "room": "Xona",
+      "checkInDate": "Kirish sanasi",
+      "checkOutDate": "Chiqish sanasi",
+      "status": "Holati",
+      "statuses": {
+        "confirmed": "Tasdiqlangan",
+        "checkedIn": "Kirgan",
+        "checkedOut": "Chiqib ketgan",
+        "cancelled": "Bekor qilingan"
+      }
+    }
+  },
+  "userNav": {
+    "profile": "Profil",
+    "settings": "Sozlamalar",
+    "logout": "Chiqish"
+  },
+  "language": {
+    "select": "Til",
+    "en": "English",
+    "ru": "Русский",
+    "uz": "Oʻzbekcha"
+  },
+  "common": {
+    "save": "O'zgarishlarni saqlash",
+    "create": "Yaratish",
+    "cancel": "Bekor qilish"
+  }
+}

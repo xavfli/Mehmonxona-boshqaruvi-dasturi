@@ -1,0 +1,106 @@
+{
+  "login": {
+    "title": "С возвращением",
+    "description": "Войдите, чтобы управлять вашим отелем",
+    "emailLabel": "Электронная почта",
+    "passwordLabel": "Пароль",
+    "button": "Войти"
+  },
+  "sidebar": {
+    "dashboard": "Панель",
+    "rooms": "Номера",
+    "reservations": "Бронирования"
+  },
+  "dashboard": {
+    "title": "Панель",
+    "description": "Обзор состояния вашего отеля.",
+    "totalRooms": "Всего номеров",
+    "availableRooms": "Свободные номера",
+    "activeReservations": "Активные брони",
+    "upcomingCheckins": "Предстоящие заезды"
+  },
+  "rooms": {
+    "title": "Управление номерами",
+    "description": "Создавайте, обновляйте и удаляйте гостиничные номера.",
+    "addRoom": "Добавить номер",
+    "filterPlaceholder": "Фильтр по номеру комнаты...",
+    "table": {
+      "roomNumber": "№ номера",
+      "type": "Тип",
+      "price": "Цена",
+      "status": "Статус",
+      "actions": "Действия"
+    },
+    "form": {
+      "addTitle": "Добавить новый номер",
+      "editTitle": "Редактировать номер",
+      "roomNumber": "Номер комнаты",
+      "type": "Тип номера",
+      "price": "Цена за ночь",
+      "status": "Статус",
+      "types": {
+        "single": "Одноместный",
+        "double": "Двухместный",
+        "suite": "Люкс"
+      },
+      "statuses": {
+        "available": "Свободен",
+        "occupied": "Занят",
+        "maintenance": "На обслуживании"
+      }
+    },
+    "actions": {
+      "edit": "Редактировать",
+      "delete": "Удалить",
+      "confirmDeleteTitle": "Вы уверены?",
+      "confirmDeleteDescription": "Это действие нельзя отменить. Это приведет к необратимому удалению номера.",
+      "cancel": "Отмена",
+      "continue": "Продолжить"
+    }
+  },
+  "reservations": {
+    "title": "Управление бронированиями",
+    "description": "Обрабатывайте бронирования клиентов, заезды и выезды.",
+    "addReservation": "Новое бронирование",
+    "filterPlaceholder": "Фильтр по имени гостя...",
+    "table": {
+      "guestName": "Имя гостя",
+      "roomNumber": "№ номера",
+      "checkIn": "Заезд",
+      "checkOut": "Выезд",
+      "status": "Статус",
+      "actions": "Действия"
+    },
+    "form": {
+      "addTitle": "Новое бронирование",
+      "editTitle": "Редактировать бронирование",
+      "guestName": "Имя гостя",
+      "room": "Номер",
+      "checkInDate": "Дата заезда",
+      "checkOutDate": "Дата выезда",
+      "status": "Статус",
+      "statuses": {
+        "confirmed": "Подтверждено",
+        "checkedIn": "Заехал",
+        "checkedOut": "Выехал",
+        "cancelled": "Отменено"
+      }
+    }
+  },
+  "userNav": {
+    "profile": "Профиль",
+    "settings": "Настройки",
+    "logout": "Выйти"
+  },
+  "language": {
+    "select": "Язык",
+    "en": "English",
+    "ru": "Русский",
+    "uz": "Oʻzbekcha"
+  },
+  "common": {
+    "save": "Сохранить изменения",
+    "create": "Создать",
+    "cancel": "Отмена"
+  }
+}

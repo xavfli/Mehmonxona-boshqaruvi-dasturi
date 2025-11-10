@@ -1,0 +1,106 @@
+{
+  "login": {
+    "title": "Welcome Back",
+    "description": "Sign in to manage your hotel",
+    "emailLabel": "Email",
+    "passwordLabel": "Password",
+    "button": "Sign In"
+  },
+  "sidebar": {
+    "dashboard": "Dashboard",
+    "rooms": "Rooms",
+    "reservations": "Reservations"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "description": "Overview of your hotel status.",
+    "totalRooms": "Total Rooms",
+    "availableRooms": "Available Rooms",
+    "activeReservations": "Active Reservations",
+    "upcomingCheckins": "Upcoming Check-ins"
+  },
+  "rooms": {
+    "title": "Room Management",
+    "description": "Create, update, and delete hotel rooms.",
+    "addRoom": "Add Room",
+    "filterPlaceholder": "Filter by room number...",
+    "table": {
+      "roomNumber": "Room No.",
+      "type": "Type",
+      "price": "Price",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "form": {
+      "addTitle": "Add New Room",
+      "editTitle": "Edit Room",
+      "roomNumber": "Room Number",
+      "type": "Room Type",
+      "price": "Price per night",
+      "status": "Status",
+      "types": {
+        "single": "Single",
+        "double": "Double",
+        "suite": "Suite"
+      },
+      "statuses": {
+        "available": "Available",
+        "occupied": "Occupied",
+        "maintenance": "Maintenance"
+      }
+    },
+    "actions": {
+      "edit": "Edit",
+      "delete": "Delete",
+      "confirmDeleteTitle": "Are you sure?",
+      "confirmDeleteDescription": "This action cannot be undone. This will permanently delete the room.",
+      "cancel": "Cancel",
+      "continue": "Continue"
+    }
+  },
+  "reservations": {
+    "title": "Reservation Management",
+    "description": "Handle customer reservations, check-ins, and check-outs.",
+    "addReservation": "New Reservation",
+    "filterPlaceholder": "Filter by guest name...",
+    "table": {
+      "guestName": "Guest Name",
+      "roomNumber": "Room No.",
+      "checkIn": "Check-in",
+      "checkOut": "Check-out",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "form": {
+      "addTitle": "New Reservation",
+      "editTitle": "Edit Reservation",
+      "guestName": "Guest Name",
+      "room": "Room",
+      "checkInDate": "Check-in Date",
+      "checkOutDate": "Check-out Date",
+      "status": "Status",
+      "statuses": {
+        "confirmed": "Confirmed",
+        "checkedIn": "Checked-in",
+        "checkedOut": "Checked-out",
+        "cancelled": "Cancelled"
+      }
+    }
+  },
+  "userNav": {
+    "profile": "Profile",
+    "settings": "Settings",
+    "logout": "Log out"
+  },
+  "language": {
+    "select": "Language",
+    "en": "English",
+    "ru": "Русский",
+    "uz": "Oʻzbekcha"
+  },
+  "common": {
+    "save": "Save changes",
+    "create": "Create",
+    "cancel": "Cancel"
+  }
+}
